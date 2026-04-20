@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build artifacts (compiled binaries)
+run
+runq
+runq_baseline
+runq_rope
+runq_fuse
+runq_tile
+runq_profile
+runq_omp
+runq_baseline_omp
+runq_rope_omp
+runq_fuse_omp
+runq_tile_omp
+runq_profile_omp
+testc
+
+# macOS debug symbol bundles
+*.dSYM/
+
+# Model checkpoints (too large / regeneratable)
+*.bin
+*.pt
+out*/
+
+# Benchmark output
+runq_bench_*.csv
+rope_baseline*.csv
+rope_optimization*.csv
+fuse_qkv_*.csv
+tiled_*.csv
+test.csv
+
+# Generated figures (uncomment to ignore; kept tracked for the deck)
+# tokps_*.png
